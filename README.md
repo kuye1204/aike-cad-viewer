@@ -6,6 +6,14 @@ AIKE CAD Viewer is a local-first browser viewer for industrial 2D/3D files. It o
 
 > Community edition v0.3.1. Files are parsed locally and are not uploaded to a server. No real customer drawings or project data are included; all demo files are synthetic.
 
+## Case study / 案例文档
+
+How AIKE moved from industrial CAD/CAM and local software work to a multi-agent engineering workflow, and how these two community releases were prepared:
+
+- [English case study](docs/case-study/CASE-STUDY.md)
+- [中文案例](docs/case-study/CASE-STUDY.zh-CN.md)
+- [Six-month maintenance roadmap](docs/case-study/MAINTENANCE-ROADMAP.md)
+
 ## Features
 
 - **STEP / STP**: triangulated preview through Open CASCADE (`occt-import-js` WASM).

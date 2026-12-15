@@ -6,6 +6,14 @@ AIKE CAD Viewer 是一款本地优先的浏览器工业二维/三维看图工具
 
 > Community edition v0.3.1。文件在本机浏览器解析，不上传服务器。仓库不包含真实客户图纸或项目数据，全部演示文件均为合成数据。
 
+## 案例文档
+
+记录 AIKE 如何从工业 CAD/CAM 与本地软件研发走向多智能体工程，以及两个社区版本的整理与发布过程：
+
+- [English case study](docs/case-study/CASE-STUDY.md)
+- [中文案例](docs/case-study/CASE-STUDY.zh-CN.md)
+- [六个月维护计划](docs/case-study/MAINTENANCE-ROADMAP.md)
+
 ## 功能
 
 - **STEP / STP**：基于 Open CASCADE（`occt-import-js` WASM）的三角网格预览。
