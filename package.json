@@ -1,0 +1,33 @@
+{
+  "name": "aike-cad-viewer",
+  "private": true,
+  "description": "Local-first browser CAD viewer for STEP, STL, DXF and PDF",
+  "license": "Apache-2.0",
+  "version": "0.3.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "prepare:wasm": "node scripts/copy-occt-wasm.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:structure": "node --test tests/structure.test.mjs"
+  },
+  "dependencies": {
+    "dxf-parser": "1.1.2",
+    "occt-import-js": "0.0.23",
+    "pdfjs-dist": "^5.4.394",
+    "three": "^0.181.0",
+    "vue": "^3.5.22"
+  },
+  "devDependencies": {
+    "@types/three": "^0.181.0",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vue-tsc": "^3.1.2"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

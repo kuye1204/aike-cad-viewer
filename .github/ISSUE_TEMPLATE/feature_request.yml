@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a focused improvement to AIKE CAD Viewer Community
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - STEP / STP
+        - STL
+        - DXF
+        - PDF
+        - 3D viewport / rendering
+        - Measurement / annotations
+        - Performance / large files
+        - Documentation / tests
+        - Other
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Contribution constraints
+      options:
+        - label: I will use synthetic files and include no real customer data.
+          required: true
+        - label: I understand the app is local-first and should not upload files by default.
+          required: true

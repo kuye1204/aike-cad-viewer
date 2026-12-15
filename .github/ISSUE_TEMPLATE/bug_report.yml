@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible problem in AIKE CAD Viewer Community
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach real customer drawings or confidential CAD files. Use a synthetic reproduction."
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open demo.step
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: File format
+      options:
+        - STEP / STP
+        - STL
+        - DXF
+        - PDF
+        - UI / general
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      placeholder: v0.3.1
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and OS
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized console output
+      description: Remove file paths, customer names and secrets.
+      render: text
